@@ -2194,8 +2194,9 @@ body.is-loaded .hero-street .s-open { transform-origin: 50% 0; animation: hs-ope
 .why-tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 0; padding: 0; list-style: none; }
 .why-tags li { padding: 6px 14px; border: 1px solid var(--line); border-radius: 999px; font-size: var(--fs-xs); font-weight: 500; color: var(--ink-2); }
 .why-list:not(.is-visible) > li { opacity: 0; transform: translateY(24px); }
-.why-no { display: grid; place-items: center; width: 52px; height: 52px; border: 1.5px solid var(--accent-text); border-radius: 8px; font-family: "Shippori Mincho", serif; font-size: 1.65rem; font-weight: 700; line-height: 1; color: var(--accent-text); transform: rotate(-4deg); }
-.why-list h3 { margin: 24px 0 12px; font-size: var(--fs-md); font-weight: 700; letter-spacing: -.02em; line-height: 1.45; }
+.why-no { font-family: "Shippori Mincho", serif; font-size: clamp(1.9rem, 2.6vw, 2.4rem); font-weight: 700; letter-spacing: .08em; line-height: 1.1; color: var(--accent-text); }
+.why-no span[data-lang="en"] { font-family: var(--serif); font-style: italic; font-weight: 400; letter-spacing: 0; }
+.why-list h3 { margin: 16px 0 12px; font-size: var(--fs-md); font-weight: 700; letter-spacing: -.02em; line-height: 1.45; }
 .why-list p { margin: 0; font-size: var(--fs-sm); line-height: 1.9; color: var(--muted); }
 
 /* ---------- home: what you get ---------- */
@@ -2225,4 +2226,20 @@ body.is-loaded .hero-street .s-open { transform-origin: 50% 0; animation: hs-ope
 @media (prefers-reduced-motion: reduce) {
   .why-list > li { transition: none; }
   .why-list:not(.is-visible) > li { opacity: 1; transform: none; }
+}
+
+/* ---------- plan cards: what each plan adds ---------- */
+.plan-box-feats .fs { display: none; }
+.plan-box-feats li.plus { font-family: var(--mono); font-size: var(--fs-xs); letter-spacing: .02em; color: rgba(242, 238, 231, .62); }
+.plan-box-feats li.plus::before { display: none; }
+.plan-box--premium .plan-box-feats li.plus + li::before, .plan-box--premium .plan-box-feats li:nth-child(-n+5)::before { background: var(--accent); }
+@media (max-width: 900px) {
+  .plan-box-lead { display: none; }
+  .plan-box-price { margin-bottom: 8px; }
+  .plan-box-feats { display: block; margin: 0 0 10px; }
+  .plan-box-feats .fl { display: none; }
+  .plan-box-feats .fs { display: inline; }
+  .plan-box-feats li { padding: 6px 0; font-size: .72rem; font-weight: 500; line-height: 1.25; align-items: center; letter-spacing: -.01em; }
+  .plan-box-feats li::before { width: 4px; height: 4px; margin-top: 0; }
+  .plan-box-feats li.plus { padding: 4px 0 6px; font-size: .66rem; color: var(--accent); }
 }
