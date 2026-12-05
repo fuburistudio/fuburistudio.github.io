@@ -2194,8 +2194,8 @@ body.is-loaded .hero-street .s-open { transform-origin: 50% 0; animation: hs-ope
 .why-tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 0; padding: 0; list-style: none; }
 .why-tags li { padding: 6px 14px; border: 1px solid var(--line); border-radius: 999px; font-size: var(--fs-xs); font-weight: 500; color: var(--ink-2); }
 .why-list:not(.is-visible) > li { opacity: 0; transform: translateY(24px); }
-.why-no { font-family: var(--serif); font-size: clamp(2.6rem, 4vw, 3.6rem); line-height: 1; color: var(--accent-text); }
-.why-list h3 { margin: 22px 0 12px; font-size: var(--fs-md); font-weight: 700; letter-spacing: -.02em; line-height: 1.45; }
+.why-no { display: grid; place-items: center; width: 52px; height: 52px; border: 1.5px solid var(--accent-text); border-radius: 8px; font-family: "Shippori Mincho", serif; font-size: 1.65rem; font-weight: 700; line-height: 1; color: var(--accent-text); transform: rotate(-4deg); }
+.why-list h3 { margin: 24px 0 12px; font-size: var(--fs-md); font-weight: 700; letter-spacing: -.02em; line-height: 1.45; }
 .why-list p { margin: 0; font-size: var(--fs-sm); line-height: 1.9; color: var(--muted); }
 
 /* ---------- home: what you get ---------- */
